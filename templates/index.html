@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papaya Leaf Disease Prediction</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- TensorFlow.js is NOT needed because prediction happens on the server -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .loader {
+            border: 8px solid #f3f3f3;
+            border-radius: 50%;
+            border-top: 8px solid #3498db;
+            width: 60px;
+            height: 60px;
+            animation: spin 2s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="bg-white rounded-lg shadow-lg p-8 max-w-lg w-full">
+        <h1 class="text-3xl font-bold text-center text-gray-800 mb-6">Papaya Leaf Disease Prediction</h1>
+        <p class="text-center text-gray-600 mb-8">Upload an image of a banana leaf to identify the disease.</p>
+
+        <div class="flex flex-col items-center">
+            <input type="file" id="imageUpload" accept="image/*" class="hidden">
+            <label for="imageUpload" id="upload-label" class="cursor-pointer bg-blue-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 ease-in-out">
+                Upload Image
+            </label>
+            <div id="image-container" class="mt-6 w-full max-w-md h-64 border-2 border-dashed border-black-300 rounded-lg flex items-center justify-center hidden">
+                <img id="imagePreview" src="#" alt="Image Preview" class="max-h-full max-w-full rounded-lg">
+            </div>
+        </div>
+
+        <div id="loader" class="loader mx-auto my-8 hidden"></div>
+
+        <div id="prediction" class="text-center mt-8 text-xl font-semibold text-black-700"></div>
+    </div>
+
+    <script>
+        const imageUpload = document.getElementById('imageUpload');
+        const imagePreview = document.getElementById('imagePreview');
+        const predictionDiv = document.getElementById('prediction');
+        const loader = document.getElementById('loader');
+        const imageContainer = document.getElementById('image-container');
+        const uploadLabel = document.getElementById('upload-label');
+
+        imageUpload.addEventListener('change', async (event) => {
+            const file = event.target.files[0];
+            if (file) {
+                // Display the selected image preview
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    imagePreview.src = e.target.result;
+                    imageContainer.classList.remove('hidden');
+                    uploadLabel.textContent = 'Change Image';
+                }
+                reader.readAsDataURL(file);
+                
+                // Clear previous results and show the loader
+                predictionDiv.innerText = '';
+                loader.classList.remove('hidden');
+
+                // Send the image to the server for prediction
+                await predict(file);
+            }
+        });
+
+        async function predict(file) {
+            // Create a FormData object to package the file for sending
+            const formData = new FormData();
+            formData.append('file', file);
+
+            try {
+                // Use the fetch API to send the image to our Flask '/predict' endpoint
+                const response = await fetch('/predict', {
+                    method: 'POST',
+                    body: formData,
+                });
+
+                if (!response.ok) {
+                    // Handle server-side errors
+                    const errorData = await response.json();
+                    throw new Error(errorData.error || `Server error: ${response.status}`);
+                }
+
+                const result = await response.json();
+                
+                // Display the prediction received from the server
+                predictionDiv.innerText = result.prediction;
+
+            } catch (error) {
+                console.error("Prediction failed:", error);
+                predictionDiv.innerText = `Error: ${error.message}`;
+            } finally {
+                // Always hide the loader after the process is complete
+                loader.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[2025-08-28 20:38:53,831] 256 absl - WARNING -Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[2025-08-28 20:38:53,864] 97 werkzeug - WARNING - * Debugger is active!
+[2025-08-28 20:38:53,873] 97 werkzeug - INFO - * Debugger PIN: 460-707-883
+[2025-08-28 20:40:18,187] 97 werkzeug - INFO -127.0.0.1 - - [28/Aug/2025 20:40:18] "GET / HTTP/1.1" 200 -
+[2025-08-28 20:40:19,542] 97 werkzeug - INFO -127.0.0.1 - - [28/Aug/2025 20:40:19] "GET / HTTP/1.1" 200 -
+[2025-08-28 20:40:21,485] 97 werkzeug - INFO -127.0.0.1 - - [28/Aug/2025 20:40:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2025-08-28 20:40:40,439] 90 root - INFO -Model Has Predicted the Disease : Yellow Sigatoka with the Confidence of :95%
+[2025-08-28 20:40:40,440] 97 werkzeug - INFO -127.0.0.1 - - [28/Aug/2025 20:40:40] "POST /predict HTTP/1.1" 200 -
+[2025-08-28 20:41:19,486] 97 werkzeug - INFO - * Detected change in 'D:\\Lec\\Machine Learning\\Projects\\Crop Disease\\Src\\exception.py', reloading
+[2025-08-28 20:41:19,489] 97 werkzeug - INFO - * Detected change in 'D:\\Lec\\Machine Learning\\Projects\\Crop Disease\\setup.py', reloading
+[2025-08-28 20:41:19,490] 97 werkzeug - INFO - * Detected change in 'D:\\Lec\\Machine Learning\\Projects\\Crop Disease\\Src\\logger.py', reloading
+[2025-08-28 20:41:19,491] 97 werkzeug - INFO - * Detected change in 'D:\\Lec\\Machine Learning\\Projects\\Crop Disease\\Src\\utils.py', reloading

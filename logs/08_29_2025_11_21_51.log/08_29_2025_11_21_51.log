@@ -1,0 +1,26 @@
+[2025-08-29 11:21:54,902] 256 absl - WARNING -Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[2025-08-29 11:21:55,012] 97 werkzeug - WARNING - * Debugger is active!
+[2025-08-29 11:21:55,047] 97 werkzeug - INFO - * Debugger PIN: 460-707-883
+[2025-08-29 11:21:55,154] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:21:55] "GET / HTTP/1.1" 200 -
+[2025-08-29 11:21:56,500] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:21:56] "GET / HTTP/1.1" 200 -
+[2025-08-29 11:21:59,175] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:21:59] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[2025-08-29 11:22:22,114] 88 root - INFO -Model Has Predicted the Disease : Black Sigatoka with the Confidence of :96%
+[2025-08-29 11:22:22,117] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:22:22] "POST /predict HTTP/1.1" 200 -
+[2025-08-29 11:22:49,625] 88 root - INFO -Model Has Predicted the Disease : Healthy with the Confidence of :100%
+[2025-08-29 11:22:49,628] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:22:49] "POST /predict HTTP/1.1" 200 -
+[2025-08-29 11:23:27,511] 88 root - INFO -Model Has Predicted the Disease : Healthy with the Confidence of :100%
+[2025-08-29 11:23:27,512] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:23:27] "POST /predict HTTP/1.1" 200 -
+[2025-08-29 11:33:50,023] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:33:50] "GET / HTTP/1.1" 200 -
+[2025-08-29 11:33:50,627] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:33:50] "GET / HTTP/1.1" 200 -
+[2025-08-29 11:34:12,632] 88 root - INFO -Model Has Predicted the Disease : Potassium Deficiency with the Confidence of :76%
+[2025-08-29 11:34:12,633] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:34:12] "POST /predict HTTP/1.1" 200 -
+[2025-08-29 11:34:22,756] 88 root - INFO -Model Has Predicted the Disease : Potassium Deficiency with the Confidence of :100%
+[2025-08-29 11:34:22,757] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:34:22] "POST /predict HTTP/1.1" 200 -
+[2025-08-29 11:35:22,252] 88 root - INFO -Model Has Predicted the Disease : Potassium Deficiency with the Confidence of :96%
+[2025-08-29 11:35:22,253] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:35:22] "POST /predict HTTP/1.1" 200 -
+[2025-08-29 11:35:36,192] 88 root - INFO -Model Has Predicted the Disease : Healthy with the Confidence of :96%
+[2025-08-29 11:35:36,192] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:35:36] "POST /predict HTTP/1.1" 200 -
+[2025-08-29 11:35:49,991] 88 root - INFO -Model Has Predicted the Disease : Healthy with the Confidence of :92%
+[2025-08-29 11:35:49,992] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:35:49] "POST /predict HTTP/1.1" 200 -
+[2025-08-29 11:36:00,754] 85 root - INFO -No leaf found in image
+[2025-08-29 11:36:00,755] 97 werkzeug - INFO -127.0.0.1 - - [29/Aug/2025 11:36:00] "POST /predict HTTP/1.1" 200 -

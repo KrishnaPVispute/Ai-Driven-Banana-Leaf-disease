@@ -1,0 +1,7 @@
+[2025-08-27 21:53:32,414] 256 absl - WARNING -Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[2025-08-27 21:53:32,452] 97 werkzeug - WARNING - * Debugger is active!
+[2025-08-27 21:53:32,466] 97 werkzeug - INFO - * Debugger PIN: 417-563-977
+[2025-08-27 21:54:00,809] 97 werkzeug - INFO -127.0.0.1 - - [27/Aug/2025 21:54:00] "GET / HTTP/1.1" 200 -
+[2025-08-27 21:54:01,950] 97 werkzeug - INFO -127.0.0.1 - - [27/Aug/2025 21:54:01] "GET / HTTP/1.1" 200 -
+[2025-08-27 21:54:42,393] 90 root - INFO -Model Has Predicted the Disease : Healthy with the Confidence of :100%
+[2025-08-27 21:54:42,397] 97 werkzeug - INFO -127.0.0.1 - - [27/Aug/2025 21:54:42] "POST /predict HTTP/1.1" 200 -

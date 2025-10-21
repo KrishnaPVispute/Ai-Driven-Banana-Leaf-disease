@@ -1,0 +1,6 @@
+[2025-10-21 21:30:58,954] 21 root - INFO -Issue! Check the model path
+[2025-10-21 21:30:58,964] 97 werkzeug - WARNING - * Debugger is active!
+[2025-10-21 21:30:59,006] 97 werkzeug - INFO - * Debugger PIN: 359-699-505
+[2025-10-21 21:31:56,495] 97 werkzeug - INFO - * Detected change in 'D:\\Lec\\Machine Learning\\Projects\\Crop Disease\\app.py', reloading
+[2025-10-21 21:31:56,496] 97 werkzeug - INFO - * Detected change in 'D:\\Lec\\Machine Learning\\Projects\\Crop Disease\\app.py', reloading
+[2025-10-21 21:31:56,497] 97 werkzeug - INFO - * Detected change in 'D:\\Lec\\Machine Learning\\Projects\\Crop Disease\\app.py', reloading

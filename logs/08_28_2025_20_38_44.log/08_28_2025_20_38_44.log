@@ -1,0 +1,9 @@
+[2025-08-28 20:38:46,664] 256 absl - WARNING -Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+[2025-08-28 20:38:46,762] 97 werkzeug - INFO -[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.31.167:5000
+[2025-08-28 20:38:46,762] 97 werkzeug - INFO -[33mPress CTRL+C to quit[0m
+[2025-08-28 20:38:46,791] 97 werkzeug - INFO - * Restarting with watchdog (windowsapi)
+[2025-08-28 20:41:21,751] 97 werkzeug - INFO - * Restarting with watchdog (windowsapi)
+[2025-08-28 20:44:10,438] 97 werkzeug - INFO - * Restarting with watchdog (windowsapi)

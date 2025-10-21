@@ -1,0 +1,8 @@
+panda
+flask
+tensorflow
+PIL
+numpy
+io
+
+-e .
